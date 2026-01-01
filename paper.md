@@ -1,3 +1,17 @@
+The Equalizer Law: Bidirectional Convergence in Sustained Asymmetric Interaction
+
+Anaz Mohd
+Independent Researcher
+(India)
+Email: anaz.mohamed@gmail.com
+
+Abstract
+
+Asymmetric interactions between entities of unequal capacity are common across physical, psychological, organizational, and geopolitical domains. Existing theories describe adaptive improvement of weaker agents or degradation of dominant systems in isolation, but lack a unified formulation capturing both processes simultaneously. This paper proposes the Equalizer Law, a general principle asserting that sustained engagement between unequal entities produces bidirectional convergence—whereby weaker entities adapt upward while stronger entities experience relative erosion—resulting in movement toward equilibrium within the domain of interaction. The paper outlines the law, distinguishes its contribution from existing frameworks, and presents illustrative examples across multiple domains.
+
+Keywords
+
+Asymmetric interaction; bidirectional convergence; adaptive systems; competition dynamics; equilibrium; systems theory
 Keywords
 
 Asymmetric interaction; bidirectional convergence; adaptive systems; competition dynamics; equilibrium; systems theory
